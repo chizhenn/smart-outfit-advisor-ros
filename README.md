@@ -26,6 +26,7 @@ cd ~/catkin_ws/src && git clone <this-repo> outfit_advisor
 pip install SpeechRecognition gTTS pyaudio ultralytics opencv-python requests
 sudo apt install mpg321 portaudio19-dev ros-noetic-cv-bridge ros-noetic-usb-cam
 export GEMINI_API_KEY='your-key'
+chmod +x ~/catkin_ws/src/outfit_advisor/*.py
 cd ~/catkin_ws && catkin_make && source devel/setup.bash
 ```
 
