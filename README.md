@@ -2,7 +2,7 @@
 
 A voice-interactive robot that checks whether your outfit suits a scenario such as an interview, a lab session or sport. You say the scenario, the camera captures your outfit, Gemini judges the fit, and the robot speaks its feedback back to you. Built on ROS Noetic and the Juno robot.
 
-Autonomous Robot course group project. I was the group leader.
+Autonomous Robot course group project. 
 
 **Tech:** ROS Noetic, Python, YOLOv8, Gemini 2.5 Flash, Google Speech Recognition, gTTS, OpenCV
 
