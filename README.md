@@ -22,7 +22,7 @@ Autonomous Robot group project.
 ## Setup
 Requires Ubuntu 20.04 and ROS Noetic.
 ```bash
-cd ~/catkin_ws/src && git clone <this-repo> outfit_advisor
+cd ~/catkin_ws/src && git clone https://github.com/chizhenn/smart-outfit-advisor-ros outfit_advisor
 pip install SpeechRecognition gTTS pyaudio ultralytics opencv-python requests
 sudo apt install mpg321 portaudio19-dev ros-noetic-cv-bridge ros-noetic-usb-cam
 export GEMINI_API_KEY='your-key'
